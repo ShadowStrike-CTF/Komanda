@@ -1,6 +1,6 @@
 # Komanda
 
-Forensic case management. Part of the Strategos Suite.
+Strategos tool. Coming soon.
 
 GitHub: https://github.com/ShadowStrike-CTF/komanda
 
